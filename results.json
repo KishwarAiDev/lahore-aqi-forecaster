@@ -1,0 +1,31 @@
+{
+  "test_days": 194,
+  "test_period": [
+    "2025-08-08",
+    "2026-02-17"
+  ],
+  "mae_rmse": {
+    "neural_network": [
+      8.6,
+      11.31
+    ],
+    "ridge": [
+      11.7,
+      14.76
+    ],
+    "tomorrow_equals_today": [
+      14.8,
+      19.79
+    ]
+  },
+  "category_accuracy": 0.84,
+  "within_one_category": 1.0,
+  "params": {
+    "hidden1": 32,
+    "hidden2": 32,
+    "dropout": 0.18799073880112066,
+    "lr": 0.005298162937212858,
+    "weight_decay": 1.106699548116293e-06,
+    "batch_size": 64
+  }
+}
